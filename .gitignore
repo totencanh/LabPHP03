@@ -1,0 +1,8 @@
+config.php
+uploads/items/*
+uploads/avatars/*
+!uploads/items/.gitkeep
+!uploads/items/seed-*.jpg
+!uploads/avatars/.gitkeep
+.DS_Store
+Thumbs.db

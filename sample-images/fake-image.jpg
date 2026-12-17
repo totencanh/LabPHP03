@@ -1,0 +1,4 @@
+Day KHONG phai la anh. Day la file van ban (text) bi doi duoi thanh .jpg.
+Dung file nay de thu upload: ung dung phai TU CHOI vi finfo nhan ra kieu that la text/plain,
+khong nam trong danh sach anh cho phep (image/jpeg, image/png, image/webp).
+Bai hoc: khong duoc tin vao duoi file hay Content-Type trinh duyet gui len.
